@@ -1,0 +1,90 @@
+<!DOCTYPE HTML>
+<!-- Lens by HTML5 UP | html5up.net | @ajlkn | CC BY 3.0.
+     Adaptación: Instantes Naturales. -->
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Instantes Naturales — Galería fotográfica</title>
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/instantes.css">
+  <script src="assets/js/instantes.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#coleccion">Saltar a la colección</a>
+  <main id="main">
+    <header id="header">
+      <p class="eyebrow">GALERÍA FOTOGRÁFICA</p>
+      <h1>Instantes<br> Naturales</h1>
+      <p>Una pausa para descubrir la belleza de seis paisajes.</p>
+      <button id="tema" type="button" aria-pressed="false">Modo oscuro</button>
+    </header>
+    <section id="coleccion" aria-labelledby="titulo-coleccion">
+      <div class="controls">
+        <h2 id="titulo-coleccion" tabindex="-1">Explora la colección</h2>
+        <label for="categoria">Categoría</label>
+        <select id="categoria"><option value="todos">Todas</option><option value="tierra">Tierra</option><option value="agua">Agua</option></select>
+        <label class="check"><input id="solo-favoritos" type="checkbox"> Solo favoritos</label>
+        <p id="resultado" role="status">6 fotografías disponibles.</p>
+      </div>
+      <div id="thumbnails">
+    <article data-categoria="tierra" data-id="0">
+      <a class="thumbnail" href="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1200&amp;q=80" aria-label="Ver Bosque" aria-current="true"><img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=650&amp;q=80" alt="Pinos verdes al pie de una pared de roca iluminada por el sol." width="650" height="440"></a>
+      <h3>Bosque</h3>
+      <button class="favorito" type="button" aria-label="Guardar Bosque en favoritos" aria-pressed="false">♡ Favorito</button>
+      <p class="descripcion">Pinos verdes al pie de una pared de roca iluminada por el sol.</p>
+    </article>
+    <article data-categoria="tierra" data-id="1">
+      <a class="thumbnail" href="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&amp;q=80" aria-label="Ver Montañas"><img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=650&amp;q=80" alt="Cordillera bajo nubes blancas y un valle con pinos en primer plano." width="650" height="440"></a>
+      <h3>Montañas</h3>
+      <button class="favorito" type="button" aria-label="Guardar Montañas en favoritos" aria-pressed="false">♡ Favorito</button>
+      <p class="descripcion">Cordillera bajo nubes blancas y un valle con pinos en primer plano.</p>
+    </article>
+    <article data-categoria="agua" data-id="2">
+      <a class="thumbnail" href="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=1200&amp;q=80" aria-label="Ver Lago"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=650&amp;q=80" alt="Cabaña de madera junto a un lago que refleja las montañas." width="650" height="440"></a>
+      <h3>Lago</h3>
+      <button class="favorito" type="button" aria-label="Guardar Lago en favoritos" aria-pressed="false">♡ Favorito</button>
+      <p class="descripcion">Cabaña de madera junto a un lago que refleja las montañas.</p>
+    </article>
+    <article data-categoria="agua" data-id="3">
+      <a class="thumbnail" href="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&amp;q=80" aria-label="Ver Mar"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=650&amp;q=80" alt="Olas turquesas sobre una playa de arena al atardecer." width="650" height="440"></a>
+      <h3>Mar</h3>
+      <button class="favorito" type="button" aria-label="Guardar Mar en favoritos" aria-pressed="false">♡ Favorito</button>
+      <p class="descripcion">Olas turquesas sobre una playa de arena al atardecer.</p>
+    </article>
+    <article data-categoria="tierra" data-id="4">
+      <a class="thumbnail" href="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=1200&amp;q=80" aria-label="Ver Desierto"><img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=650&amp;q=80" alt="Mesetas de roca rojiza en un desierto bajo el cielo azul." width="650" height="440"></a>
+      <h3>Desierto</h3>
+      <button class="favorito" type="button" aria-label="Guardar Desierto en favoritos" aria-pressed="false">♡ Favorito</button>
+      <p class="descripcion">Mesetas de roca rojiza en un desierto bajo el cielo azul.</p>
+    </article>
+    <article data-categoria="agua" data-id="5">
+      <a class="thumbnail" href="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=1200&amp;q=80" aria-label="Ver Cascada"><img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=650&amp;q=80" alt="Cascada de varios saltos entre vegetación verde y rocas." width="650" height="440"></a>
+      <h3>Cascada</h3>
+      <button class="favorito" type="button" aria-label="Guardar Cascada en favoritos" aria-pressed="false">♡ Favorito</button>
+      <p class="descripcion">Cascada de varios saltos entre vegetación verde y rocas.</p>
+    </article>
+      </div>
+    </section>
+    <footer id="footer">
+      <p>Plantilla: <a href="https://html5up.net/lens">Lens de HTML5 UP</a>, adaptada bajo <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+      <p><a href="creditos.html">Créditos de las fotografías</a></p>
+    </footer>
+  </main>
+  <section id="viewer" aria-labelledby="titulo-visor">
+    <div class="slide active">
+      <img class="image" id="foto-principal" src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=1200&amp;q=80" alt="Pinos verdes al pie de una pared de roca iluminada por el sol.">
+      <div class="caption">
+        <div class="viewer-actions">
+          <button id="anterior" type="button" aria-label="Fotografía anterior">←</button>
+          <button id="siguiente" type="button" aria-label="Fotografía siguiente">→</button>
+          <button id="ajuste" type="button" aria-pressed="false">Ver completa</button>
+        </div>
+        <h2 id="titulo-visor">Bosque</h2>
+        <p id="detalle" role="status">Pinos verdes al pie de una pared de roca iluminada por el sol.</p>
+        <span id="posicion">1 de 6</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
